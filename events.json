@@ -3,33 +3,6 @@
  "venue": "liv las vegas",
  "events": [
   {
-   "d": "2026-11-13",
-   "n": "Max Styler",
-   "g": "edm",
-   "t": "House",
-   "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-GY1SZ8/max-styler/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/08/260000-LLV-Resident-Artists-Max-Styler-500x500-BG6.jpg"
-  },
-  {
-   "d": "2026-11-14",
-   "n": "Cassian",
-   "g": "edm",
-   "t": "Melodic house",
-   "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-98GYQU/cassian/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/08/260000-LLV-Resident-Artists-Cassian-500x500-BG1.jpg"
-  },
-  {
-   "d": "2026-11-15",
-   "n": "Benjo",
-   "g": "edm",
-   "t": "Electronic",
-   "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-8LTRKF/benjo/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/08/260000-LLV-Resident-Artists-Benjo-500x500-BG4.jpg"
-  },
-  {
    "d": "2026-11-19",
    "n": "Prospa: Race Week",
    "g": "edm",
