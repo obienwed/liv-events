@@ -541,15 +541,6 @@
    "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmvKB-1782856452916-mWvx-21.png"
   },
   {
-   "d": "2027-05-16",
-   "n": "Special Guest: EDC Week",
-   "g": "open",
-   "t": "Open format",
-   "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-LGT7LN/special-guest-edc-week/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmvKB-1782856452916-mWvx-22.png"
-  },
-  {
    "d": "2027-05-19",
    "n": "Special Guest: EDC Week",
    "g": "open",
@@ -586,13 +577,13 @@
    "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmvKB-1782856452916-mWvx-26.png"
   },
   {
-   "d": "2027-05-23",
+   "d": "2027-05-24",
    "n": "Special Guest: EDC Week",
    "g": "open",
    "t": "Open format",
    "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-46LIBT/special-guest-edc-week/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmvKB-1782856452916-mWvx-27.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-LGT7LN/special-guest-edc-week/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmvKB-1782856452916-mWvx-22.png"
   },
   {
    "d": "2027-05-28",
@@ -656,6 +647,15 @@
    "time": "22:30",
    "url": "https://www.livnightclub.com/las-vegas/event/EVE-2RGCQS/special-guest/",
    "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmvKB-1782856452916-mWvx-34.png"
+  },
+  {
+   "d": "2027-06-12",
+   "n": "Special Guest",
+   "g": "open",
+   "t": "Open format",
+   "time": "22:30",
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-JN7UY0/special-guest/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmvKB-1782856452916-mWvx-35.png"
   }
  ]
 }
