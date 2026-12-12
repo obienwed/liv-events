@@ -3,15 +3,6 @@
  "venue": "liv las vegas",
  "events": [
   {
-   "d": "2026-12-11",
-   "n": "Layton Giordani",
-   "g": "edm",
-   "t": "Techno / house",
-   "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-S84WF7/layton-giordani/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/08/260000-LLV-Resident-Artists-Layton-Giordani-500x500-BG5.jpg"
-  },
-  {
    "d": "2026-12-12",
    "n": "Dom Dolla",
    "g": "edm",
@@ -656,6 +647,15 @@
    "time": "22:30",
    "url": "https://www.livnightclub.com/las-vegas/event/EVE-2RGCQS/special-guest/",
    "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmvKB-1782856452916-mWvx-34.png"
+  },
+  {
+   "d": "2027-06-12",
+   "n": "Special Guest",
+   "g": "open",
+   "t": "Open format",
+   "time": "22:30",
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-JN7UY0/special-guest/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmvKB-1782856452916-mWvx-35.png"
   }
  ]
 }
