@@ -3,85 +3,40 @@
  "venue": "liv beach",
  "events": [
   {
-   "d": "2027-03-05",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
-   "time": "11:00",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-Y8MGVI/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/Beach-Web-500x500-1.png"
-  },
-  {
    "d": "2027-03-06",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
+   "n": "Cloonee",
+   "g": "edm",
+   "t": "Tech house",
    "time": "11:00",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-XUDNT2/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/Beach-Web-500x500-2.png"
-  },
-  {
-   "d": "2027-03-07",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
-   "time": "11:00",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-PENC5R/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/Beach-Web-500x500-3.png"
-  },
-  {
-   "d": "2027-03-12",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
-   "time": "11:00",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-0M3PPV/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/Beach-Web-500x500-6.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-XUDNT2/cloonee/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/WCRE3-1770760706781-PXA0.jpg"
   },
   {
    "d": "2027-03-13",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
+   "n": "Sidepiece",
+   "g": "edm",
+   "t": "House",
    "time": "11:00",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-691B1S/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/Beach-Web-500x500-5.png"
-  },
-  {
-   "d": "2027-03-14",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
-   "time": "11:00",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-RVYBZ3/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/Beach-Web-500x500-4.png"
-  },
-  {
-   "d": "2027-03-19",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
-   "time": "11:00",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-SLVRWM/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/Beach-Web-500x500-8.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-691B1S/sidepiece/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/mqqg8-1771545716632-rtsr.jpg"
   },
   {
    "d": "2027-03-20",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
+   "n": "Disco Lines",
+   "g": "edm",
+   "t": "House",
    "time": "11:00",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-69B0F7/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/Beach-Web-500x500-9.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-69B0F7/disco-lines/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/1wlvV-1770834344102-WKTt-1.jpg"
   },
   {
    "d": "2027-03-21",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
+   "n": "Vice",
+   "g": "edm",
+   "t": "Electronic",
    "time": "11:00",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-3XZQEW/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/Beach-Web-500x500-10.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-3XZQEW/vice/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/vTM7a-1772061559699-ZMv6.jpg"
   },
   {
    "d": "2027-03-26",
@@ -94,39 +49,31 @@
   },
   {
    "d": "2027-03-27",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
+   "n": "Disco Lines",
+   "g": "edm",
+   "t": "House",
    "time": "11:00",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-6WWUT2/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/Beach-Web-500x500-12.png"
-  },
-  {
-   "d": "2027-03-28",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
-   "time": "11:00",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-GBSPNN/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/Beach-Web-500x500-13.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-6WWUT2/disco-lines/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/1wlvV-1770834344102-WKTt.jpg"
   },
   {
    "d": "2027-04-02",
-   "n": "Special Guest",
+   "n": "Sommer Ray",
    "g": "open",
    "t": "Open format",
    "time": "11:00",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-TO8LV4/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/Beach-Web-500x500-14.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-TO8LV4/sommer-ray/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/PGgLU-1775590113993-XL4K.jpg"
   },
   {
    "d": "2027-04-03",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
+   "n": "Dom Dolla",
+   "g": "edm",
+   "t": "House",
    "time": "11:00",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-5B00JT/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/Beach-Web-500x500-15.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-5B00JT/dom-dolla/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/igHv7-1772050769199-3LFf-1.jpeg",
+   "f": 1
   },
   {
    "d": "2027-04-04",
@@ -148,12 +95,13 @@
   },
   {
    "d": "2027-04-10",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
+   "n": "Tiësto",
+   "g": "edm",
+   "t": "EDM",
    "time": "11:00",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-HSW75I/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/Beach-Web-500x500-18.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-HSW75I/tiesto/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/2-1769021408583-HW1w.jpg",
+   "f": 1
   },
   {
    "d": "2027-04-11",
@@ -202,12 +150,13 @@
   },
   {
    "d": "2027-04-24",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
+   "n": "Dom Dolla",
+   "g": "edm",
+   "t": "House",
    "time": "11:00",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-3TZR7U/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/Beach-Web-500x500-24.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-3TZR7U/dom-dolla/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/QchrS-1797381862808-cqcn.jpeg",
+   "f": 1
   },
   {
    "d": "2027-04-25",
@@ -220,12 +169,12 @@
   },
   {
    "d": "2027-04-30",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
+   "n": "Knolldoll",
+   "g": "edm",
+   "t": "Electronic",
    "time": "11:00",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-KPDMAU/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/Beach-Web-500x500-26.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-KPDMAU/knolldoll/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/PAVtl-1777579106862-EehZ.jpg"
   },
   {
    "d": "2027-05-01",
@@ -256,12 +205,13 @@
   },
   {
    "d": "2027-05-08",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
+   "n": "Dom Dolla",
+   "g": "edm",
+   "t": "House",
    "time": "11:00",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-VL6XMH/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/Beach-Web-500x500-30.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-VL6XMH/dom-dolla/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/QchrS-1797381862808-cqcn-1.jpeg",
+   "f": 1
   },
   {
    "d": "2027-05-09",
@@ -301,21 +251,22 @@
   },
   {
    "d": "2027-05-15",
-   "n": "Special Guest: EDC WEEK",
-   "g": "open",
-   "t": "Open format",
+   "n": "Dom Dolla: EDC WEEK",
+   "g": "edm",
+   "t": "House",
    "time": "11:00",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-PFIEQ4/special-guest-edc-week/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/Beach-Web-500x500-35.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-PFIEQ4/dom-dolla-edc-week/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/igHv7-1772050769199-3LFf.jpeg",
+   "f": 1
   },
   {
    "d": "2027-05-16",
-   "n": "Special Guest: EDC WEEK",
-   "g": "open",
-   "t": "Open format",
+   "n": "Cloonee: EDC WEEK",
+   "g": "edm",
+   "t": "Tech house",
    "time": "11:00",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-TFG3UX/special-guest-edc-week/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/Beach-Web-500x500-36.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-TFG3UX/cloonee-edc-week/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/T8ilA-1797381674799-CIOy.jpg"
   },
   {
    "d": "2027-05-19",
@@ -364,12 +315,12 @@
   },
   {
    "d": "2027-05-28",
-   "n": "Special Guest: MEMORIAL DAY WEEKEND",
+   "n": "Special Guest",
    "g": "open",
    "t": "Open format",
    "time": "11:00",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-5SERCU/special-guest-memorial-day-weekend/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/Beach-Web-500x500-42.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-5SERCU/special-guest/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/1ual8-1796251992840-WZLO.png"
   },
   {
    "d": "2027-05-29",
@@ -382,30 +333,31 @@
   },
   {
    "d": "2027-05-30",
-   "n": "Special Guest: MEMORIAL DAY WEEKEND",
-   "g": "open",
-   "t": "Open format",
+   "n": "Cloonee: MEMORIAL DAY WEEKEND",
+   "g": "edm",
+   "t": "Tech house",
    "time": "11:00",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-SJ1QZV/special-guest-memorial-day-weekend/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/Beach-Web-500x500-44.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-SJ1QZV/cloonee-memorial-day-weekend/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/T8ilA-1797381674799-CIOy-1.jpg"
   },
   {
    "d": "2027-06-04",
-   "n": "Special Guest",
+   "n": "Sommer Ray",
    "g": "open",
    "t": "Open format",
    "time": "11:00",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-SXCT74/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/Beach-Web-500x500-45.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-SXCT74/sommer-ray/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/PGgLU-1775590113993-XL4K-1.jpg"
   },
   {
    "d": "2027-06-05",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
+   "n": "Tiësto",
+   "g": "edm",
+   "t": "EDM",
    "time": "11:00",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-175S6B/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/Beach-Web-500x500-46.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-175S6B/tiesto/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/2-1769021408583-HW1w-1.jpg",
+   "f": 1
   },
   {
    "d": "2027-06-06",
@@ -418,21 +370,21 @@
   },
   {
    "d": "2027-06-11",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
+   "n": "Westend",
+   "g": "edm",
+   "t": "Tech house",
    "time": "00:00",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-S6BJJQ/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/Beach-Web-500x500-48.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-S6BJJQ/westend/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/F0s86-1791407044323-9uHk.jpg"
   },
   {
    "d": "2027-06-12",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
+   "n": "Disco Lines",
+   "g": "edm",
+   "t": "House",
    "time": "11:00",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-PDGM85/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/Beach-Web-500x500-50.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-PDGM85/disco-lines/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/U7uhA-1797381736891-KWON.jpg"
   },
   {
    "d": "2027-06-13",
@@ -442,6 +394,34 @@
    "time": "11:00",
    "url": "https://www.livnightclub.com/las-vegas/event/EVE-KOYKG9/special-guest/",
    "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/Beach-Web-500x500-49.png"
+  },
+  {
+   "d": "2027-06-18",
+   "n": "Sam Feldt",
+   "g": "edm",
+   "t": "Future house",
+   "time": "11:00",
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-ZBFMU3/sam-feldt/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmoKL-1782414896657-iokx.jpeg",
+   "f": 1
+  },
+  {
+   "d": "2027-06-19",
+   "n": "Disco Lines",
+   "g": "edm",
+   "t": "House",
+   "time": "11:00",
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-W6GRF8/disco-lines/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/U7uhA-1797381736891-KWON-1.jpg"
+  },
+  {
+   "d": "2027-06-20",
+   "n": "Special Guest",
+   "g": "open",
+   "t": "Open format",
+   "time": "11:00",
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-UB5JAF/special-guest/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/Beach-Web-500x500-53.png"
   }
  ]
 }

@@ -3,15 +3,6 @@
  "venue": "liv las vegas",
  "events": [
   {
-   "d": "2026-12-13",
-   "n": "Knolldoll",
-   "g": "edm",
-   "t": "Electronic",
-   "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-48QCDT/knolldoll/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/08/260000-LLV-Resident-Artists-Knolldoll-500x500-BG5-1.jpg"
-  },
-  {
    "d": "2026-12-18",
    "n": "Four Color Zack",
    "g": "edm",
@@ -58,6 +49,15 @@
    "time": "22:30",
    "url": "https://www.livnightclub.com/las-vegas/event/EVE-PIIO60/sidepiece/",
    "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/09/44uTI-1788372491381-Vym1.jpg"
+  },
+  {
+   "d": "2027-01-07",
+   "n": "Special Guest",
+   "g": "open",
+   "t": "Open format",
+   "time": "22:30",
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-4OZFFN/special-guest/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmvKB-1782856452916-mWvx.png"
   },
   {
    "d": "2027-01-08",
@@ -171,12 +171,12 @@
   },
   {
    "d": "2027-02-12",
-   "n": "Special Guest: Big Game Weekend",
-   "g": "open",
-   "t": "Open format",
+   "n": "Meduza: Big Game Weekend",
+   "g": "edm",
+   "t": "Electronic",
    "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-M6QCL1/special-guest-big-game-weekend/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/11/MmvKB-1782856452916-mWvx-12.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-M6QCL1/meduza-big-game-weekend/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/11/270000-LLV-Resident-Artists-Meduza-500x500-BG2.jpg"
   },
   {
    "d": "2027-02-13",
@@ -199,12 +199,12 @@
   },
   {
    "d": "2027-02-19",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
+   "n": "ChaseWest",
+   "g": "edm",
+   "t": "Electronic",
    "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-ZWKH38/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/11/MmvKB-1782856452916-mWvx-11.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-ZWKH38/chasewest/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/11/260000-LLV-Resident-Artists-ChaseWest-500x500-BG6.jpg"
   },
   {
    "d": "2027-02-20",
@@ -226,21 +226,21 @@
   },
   {
    "d": "2027-02-27",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
+   "n": "Pawsa",
+   "g": "edm",
+   "t": "Electronic",
    "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-V09S61/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/11/MmvKB-1782856452916-mWvx-10.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-V09S61/pawsa/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/11/985ADC3D-63CF-4A00-A55F-D3A36369F5A1.jpg"
   },
   {
    "d": "2027-03-05",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
+   "n": "Ian Asher",
+   "g": "edm",
+   "t": "Electronic",
    "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-HUL5VB/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/11/MmvKB-1782856452916-mWvx-9.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-HUL5VB/ian-asher/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/11/270000-LLV-Resident-Artists-Ian-Asher-500x500-BG1-1.jpg"
   },
   {
    "d": "2027-03-05",
@@ -253,21 +253,22 @@
   },
   {
    "d": "2027-03-06",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
+   "n": "D.O.D",
+   "g": "edm",
+   "t": "Bass / dubstep",
    "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-L6EMOK/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/11/MmvKB-1782856452916-mWvx-8.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-L6EMOK/d-o-d/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/11/260000-LLV-Resident-Artists-D.O.D-500x500-BG4.jpg"
   },
   {
    "d": "2027-03-12",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
+   "n": "Tiësto",
+   "g": "edm",
+   "t": "EDM",
    "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-2U4R9Z/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/11/MmvKB-1782856452916-mWvx-7.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-2U4R9Z/tiesto/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/11/VQNug-1790099965251-B48s.png",
+   "f": 1
   },
   {
    "d": "2027-03-13",
@@ -289,12 +290,13 @@
   },
   {
    "d": "2027-03-20",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
+   "n": "Dom Dolla",
+   "g": "edm",
+   "t": "House",
    "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-QRZ1VM/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/11/MmvKB-1782856452916-mWvx-4.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-QRZ1VM/dom-dolla/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/11/1ovlI-1793296673354-1DAZ.jpeg",
+   "f": 1
   },
   {
    "d": "2027-03-21",
@@ -307,39 +309,32 @@
   },
   {
    "d": "2027-03-26",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
+   "n": "Metro Boomin",
+   "g": "hiphop",
+   "t": "Hip-hop",
    "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-8VFMRX/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/11/MmvKB-1782856452916-mWvx-2.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-8VFMRX/metro-boomin/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/11/b5s2T-1794435353764-xWHU.jpg",
+   "f": 1
   },
   {
    "d": "2027-03-27",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
+   "n": "Levity",
+   "g": "edm",
+   "t": "Electronic",
    "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-C6J577/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/11/MmvKB-1782856452916-mWvx-1.png"
-  },
-  {
-   "d": "2027-03-28",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
-   "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-S3K4XM/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/11/MmvKB-1782856452916-mWvx.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-C6J577/levity/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/11/H2QJh-1796409694307-DLlg.jpg"
   },
   {
    "d": "2027-04-02",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
+   "n": "Metro Boomin",
+   "g": "hiphop",
+   "t": "Hip-hop",
    "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-5XBEW6/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmvKB-1782856452916-mWvx.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-5XBEW6/metro-boomin/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/b5s2T-1794435353764-xWHU.jpg",
+   "f": 1
   },
   {
    "d": "2027-04-03",
@@ -352,21 +347,21 @@
   },
   {
    "d": "2027-04-04",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
+   "n": "Purple",
+   "g": "edm",
+   "t": "Electronic",
    "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-CABXPU/special-guest/",
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-CABXPU/purple/",
    "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmvKB-1782856452916-mWvx-2.png"
   },
   {
    "d": "2027-04-09",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
+   "n": "Meduza",
+   "g": "edm",
+   "t": "Electronic",
    "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-AVBRDJ/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmvKB-1782856452916-mWvx-3.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-AVBRDJ/meduza/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/270000-LLV-Resident-Artists-Meduza-500x500-BG5.jpg"
   },
   {
    "d": "2027-04-10",
@@ -388,12 +383,12 @@
   },
   {
    "d": "2027-04-16",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
+   "n": "Matroda",
+   "g": "edm",
+   "t": "Bass house",
    "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-J5HX16/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmvKB-1782856452916-mWvx-6.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-J5HX16/matroda/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/260000-LLV-Resident-Artists-Matroda-500x500-BG4.jpg"
   },
   {
    "d": "2027-04-17",
@@ -415,48 +410,50 @@
   },
   {
    "d": "2027-04-23",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
+   "n": "Tiësto",
+   "g": "edm",
+   "t": "EDM",
    "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-RWBD2B/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmvKB-1782856452916-mWvx-9.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-RWBD2B/tiesto/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/VQNug-1790099965251-B48s.png",
+   "f": 1
   },
   {
    "d": "2027-04-24",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
+   "n": "Ian Asher",
+   "g": "edm",
+   "t": "Electronic",
    "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-81J6KN/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmvKB-1782856452916-mWvx-10.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-81J6KN/ian-asher/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/fhJ4T-1796150486593-LeGm.jpg"
   },
   {
    "d": "2027-04-25",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
+   "n": "Bryce Alakai",
+   "g": "edm",
+   "t": "Electronic",
    "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-3CZ30Q/special-guest/",
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-3CZ30Q/bryce-alakai/",
    "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmvKB-1782856452916-mWvx-11.png"
   },
   {
    "d": "2027-04-30",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
+   "n": "Max Styler",
+   "g": "edm",
+   "t": "House",
    "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-X5KL6U/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmvKB-1782856452916-mWvx-12.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-X5KL6U/max-styler/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/260000-LLV-Resident-Artists-Max-Styler-500x500-BG2.jpg"
   },
   {
    "d": "2027-05-01",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
+   "n": "Metro Boomin",
+   "g": "hiphop",
+   "t": "Hip-hop",
    "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-P2PHM0/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmvKB-1782856452916-mWvx-13.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-P2PHM0/metro-boomin/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/260000-LLV-Resident-Artists-Metro-Boomin-500x500-BG1.jpg",
+   "f": 1
   },
   {
    "d": "2027-05-02",
@@ -469,20 +466,20 @@
   },
   {
    "d": "2027-05-07",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
+   "n": "Slander",
+   "g": "edm",
+   "t": "Electronic",
    "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-J2FV4N/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmvKB-1782856452916-mWvx-15.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-J2FV4N/slander/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/260000-LLV-Resident-Artists-Slander-500x500-BG6.jpg"
   },
   {
    "d": "2027-05-08",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
+   "n": "Sonny Fodera",
+   "g": "edm",
+   "t": "Electronic",
    "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-P1FA5I/special-guest/",
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-P1FA5I/sonny-fodera/",
    "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmvKB-1782856452916-mWvx-16.png"
   },
   {
@@ -496,57 +493,59 @@
   },
   {
    "d": "2027-05-12",
-   "n": "Special Guest: EDC Week",
-   "g": "open",
-   "t": "Open format",
+   "n": "Prospa: EDC Week",
+   "g": "edm",
+   "t": "House / breaks",
    "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-V7X1SL/special-guest-edc-week/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmvKB-1782856452916-mWvx-19.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-V7X1SL/prospa-edc-week/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/260000-LLV-Resident-Artists-Prospa-500x500-BG5.jpg"
   },
   {
    "d": "2027-05-13",
-   "n": "Special Guest: EDC WEEK",
+   "n": "Special Guest: EDC Week",
    "g": "open",
    "t": "Open format",
    "time": "22:00",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-TT7DXO/special-guest-edc-week/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/500x500-1-39.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-6EANV9/special-guest-edc-week/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/500x500-1-41.png"
   },
   {
    "d": "2027-05-14",
-   "n": "Special Guest: EDC Week",
-   "g": "open",
-   "t": "Open format",
+   "n": "Tiësto: EDC Week",
+   "g": "edm",
+   "t": "EDM",
    "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-41G3P0/special-guest-edc-week/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmvKB-1782856452916-mWvx-20.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-41G3P0/tiesto-edc-week/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/260000-LLV-Resident-Artists-Tiesto-500x500-1.jpg",
+   "f": 1
   },
   {
    "d": "2027-05-15",
-   "n": "Special Guest: EDC Week",
-   "g": "open",
-   "t": "Open format",
+   "n": "Meduza: EDC Week",
+   "g": "edm",
+   "t": "Electronic",
    "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-BNIW91/special-guest-edc-week/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmvKB-1782856452916-mWvx-21.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-BNIW91/meduza-edc-week/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/270000-LLV-Resident-Artists-Meduza-500x500-BG3.jpg"
   },
   {
    "d": "2027-05-19",
-   "n": "Special Guest: EDC Week",
-   "g": "open",
-   "t": "Open format",
+   "n": "Prospa: EDC Week",
+   "g": "edm",
+   "t": "House / breaks",
    "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-CS98AH/special-guest-edc-week/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmvKB-1782856452916-mWvx-23.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-CS98AH/prospa-edc-week/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/260000-LLV-Resident-Artists-Prospa-500x500-BG6.jpg"
   },
   {
    "d": "2027-05-20",
-   "n": "Special Guest: EDC Week",
-   "g": "open",
-   "t": "Open format",
+   "n": "Dom Dolla: EDC Week",
+   "g": "edm",
+   "t": "House",
    "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-LHW4C5/special-guest-edc-week/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmvKB-1782856452916-mWvx-24.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-LHW4C5/dom-dolla-edc-week/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/1ovlI-1793296673354-1DAZ.jpeg",
+   "f": 1
   },
   {
    "d": "2027-05-21",
@@ -559,39 +558,42 @@
   },
   {
    "d": "2027-05-22",
-   "n": "Special Guest: EDC Week",
-   "g": "open",
-   "t": "Open format",
+   "n": "Sidepiece: EDC Week",
+   "g": "edm",
+   "t": "House",
    "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-X2J5Z0/special-guest-edc-week/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmvKB-1782856452916-mWvx-26.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-X2J5Z0/sidepiece-edc-week/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/260000-LLV-Resident-Artists-Sidepiece-500x500-BG1.jpg"
   },
   {
    "d": "2027-05-24",
-   "n": "Special Guest: EDC Week",
-   "g": "open",
-   "t": "Open format",
+   "n": "Dom Dolla: EDC Week",
+   "g": "edm",
+   "t": "House",
    "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-LGT7LN/special-guest-edc-week/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmvKB-1782856452916-mWvx-22.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-LGT7LN/dom-dolla-edc-week/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/1ovlI-1793296673354-1DAZ-1.jpeg",
+   "f": 1
   },
   {
    "d": "2027-05-28",
-   "n": "Special Guest: Memorial Day Weekend",
-   "g": "open",
-   "t": "Open format",
+   "n": "Dom Dolla: Memorial Day Weekend",
+   "g": "edm",
+   "t": "House",
    "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-NBOETU/special-guest-memorial-day-weekend/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmvKB-1782856452916-mWvx-28.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-NBOETU/dom-dolla-memorial-day-weekend/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/1ovlI-1793296673354-1DAZ-2.jpeg",
+   "f": 1
   },
   {
    "d": "2027-05-29",
-   "n": "Special Guest: Memorial Day Weekend",
-   "g": "open",
-   "t": "Open format",
+   "n": "Tiësto: Memorial Day Weekend",
+   "g": "edm",
+   "t": "EDM",
    "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-OXFWU6/special-guest-memorial-day-weekend/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmvKB-1782856452916-mWvx-29.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-OXFWU6/tiesto-memorial-day-weekend/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/260000-LLV-Resident-Artists-Tiesto-500x500-2.jpg",
+   "f": 1
   },
   {
    "d": "2027-05-30",
@@ -613,12 +615,12 @@
   },
   {
    "d": "2027-06-05",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
+   "n": "Gorgon City",
+   "g": "edm",
+   "t": "Electronic",
    "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-AN7FBH/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmvKB-1782856452916-mWvx-32.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-AN7FBH/gorgon-city/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/260000-LLV-Resident-Artists-Gorgon-City-500x500-BG1.jpg"
   },
   {
    "d": "2027-06-06",
@@ -631,21 +633,58 @@
   },
   {
    "d": "2027-06-11",
-   "n": "Special Guest",
-   "g": "open",
-   "t": "Open format",
+   "n": "Metro Boomin",
+   "g": "hiphop",
+   "t": "Hip-hop",
    "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-2RGCQS/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmvKB-1782856452916-mWvx-34.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-2RGCQS/metro-boomin/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/260000-LLV-Resident-Artists-Metro-Boomin-500x500-BG1-1.jpg",
+   "f": 1
   },
   {
    "d": "2027-06-12",
+   "n": "Eli Brown",
+   "g": "edm",
+   "t": "Tech house",
+   "time": "22:30",
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-JN7UY0/eli-brown/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/260000-LLV-Resident-Artists-Eli-Brown-500x500-BG2.jpg"
+  },
+  {
+   "d": "2027-06-13",
    "n": "Special Guest",
    "g": "open",
    "t": "Open format",
    "time": "22:30",
-   "url": "https://www.livnightclub.com/las-vegas/event/EVE-JN7UY0/special-guest/",
-   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmvKB-1782856452916-mWvx-35.png"
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-DD9HRL/special-guest/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmvKB-1782856452916-mWvx-36.png"
+  },
+  {
+   "d": "2027-06-18",
+   "n": "Meduza",
+   "g": "edm",
+   "t": "Electronic",
+   "time": "22:30",
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-VVK5HJ/meduza/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/270000-LLV-Resident-Artists-Meduza-500x500-BG1.jpg"
+  },
+  {
+   "d": "2027-06-19",
+   "n": "Layton Giordani",
+   "g": "edm",
+   "t": "Techno / house",
+   "time": "22:30",
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-QGC05U/layton-giordani/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/260000-LLV-Resident-Artists-Layton-Giordani-500x500-BG2.jpg"
+  },
+  {
+   "d": "2027-06-20",
+   "n": "Special Guest",
+   "g": "open",
+   "t": "Open format",
+   "time": "22:30",
+   "url": "https://www.livnightclub.com/las-vegas/event/EVE-XCJVTP/special-guest/",
+   "img": "https://www.livnightclub.com/las-vegas/wp-content/uploads/2026/12/MmvKB-1782856452916-mWvx-39.png"
   }
  ]
 }
